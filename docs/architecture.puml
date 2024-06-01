@@ -1,0 +1,8 @@
+@startuml
+title analytics-forge Architecture
+cloud {
+  [Data Processing]
+  [Analytics]
+  [Storage]
+}
+@enduml
