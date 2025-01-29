@@ -77,3 +77,5 @@ feat: Implement data lineage
 feat: Add data quality checks
 // Updated: 2025-01-22T10:00:00
 feat: Set up data catalog
+// Updated: 2025-01-29T10:00:00
+feat: Implement data governance
